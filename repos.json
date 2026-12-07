@@ -1,34 +1,14 @@
-[  {
-    "kernelSource": {
-      "name": "gta4xl",
-      "repo": "https://github.com/LineageOS/android_kernel_samsung_gta4xl",
-      "branch": "lineage-22.1",
-      "device": "exynos9611-gta4xl"
+[
+  {
+    "device": "bluejay",
+    "manifest": {
+      "repo": "https://android.googlesource.com/kernel/manifest",
+      "branch": "android-gs-bluejay-6.1-android16"
     },
-    "withKernelSU": false,
-    "toolchains": [
-      {
-        "repo": "https://android.googlesource.com/platform/prebuilts/gas/linux-x86",
-        "branch": "master",
-        "name": "gas"
-      },
-      {
-        "repo": "https://gitlab.com/ThankYouMario/android_prebuilts_clang-standalone/",
-        "branch": "18",
-        "name": "clang"
-      }
-    ],
-    "params": {
-      "ARCH": "arm64",
-      "CROSS_COMPILE": "aarch64-linux-gnu-",
-      "CROSS_COMPILE_ARM32": "arm-linux-gnueabi-",
-      "CROSS_COMPILE_COMPAT": "arm-linux-gnueabi-",
-      "CLANG_TRIPLE": "aarch64-linux-gnu-",
-      "AR": "",
-      "CC": "clang"
+    "build": {
+      "system": "kleaf",
+      "sourceKernel": true
     },
-    "extraParams": {
-      "KEEP": ""
-    }
+    "withKernelSU": false
   }
 ]

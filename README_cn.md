@@ -1,3 +1,7 @@
+> **旧版文档：** 本文描述旧的 Make/独立工具链构建流程，不适用于当前的
+> Pixel 6a Android 16 配置。请参阅 [README.md](README.md) 中的
+> repo manifest / Kleaf 构建说明；当前不支持 KernelSU 集成。
+
 <div align = center>
 
 <img src="./.assets/DogDayAndroid.png" width="200" height="175" alt="banner">
